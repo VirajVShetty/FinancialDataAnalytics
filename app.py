@@ -21,7 +21,7 @@ CSV = Path(__file__).parent / "FRB_G19.csv"
 REV, NON, TOT = "#d62728", "#1f77b4", "#6c757d"
 
 st.set_page_config(
-    page_title="US Consumer Credit — G.19",
+    page_title="US Consumer Credit",
     page_icon="💳",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -169,8 +169,8 @@ k5.metric("Peak revolving share", f"{df.revolving_share.max():.1f}%",
 st.divider()
 
 tabs = st.tabs([
-    "📈 Levels", "📊 Growth", "🥧 Composition", "⚖️ Comparison",
-    "🏦 Components", "🗂️ Data",
+    "Levels", "Growth", "Composition", "Comparison",
+    "Components", "Data",
 ])
 
 
